@@ -870,4 +870,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/nmin11/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/nmin11/LeetCode/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
