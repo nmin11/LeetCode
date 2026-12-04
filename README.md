@@ -874,4 +874,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/nmin11/LeetCode/tree/master/0005-longest-palindromic-substring) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/nmin11/LeetCode/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
